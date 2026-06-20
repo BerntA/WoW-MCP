@@ -1,0 +1,13 @@
+{
+  "servers": {
+    "wow-mcp": {
+      "type": "stdio",
+      "command": "dotnet",
+      "args": ["run", "--project", "MCP/MCP.csproj"],
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "Scraper:ClassicDb": "https://classicdb.ch"
+      }
+    }
+  }
+}

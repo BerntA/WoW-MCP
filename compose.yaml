@@ -1,0 +1,7 @@
+﻿services:
+  wow-mcp:
+    image: wow-mcp
+    build:
+      context: .
+      dockerfile: MCP/Dockerfile
+
